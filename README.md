@@ -207,7 +207,7 @@ Get markdown index and usage guide.
 
 ## Data Freshness
 
-All regulation files carry a `Last Updated` header. Current research date: **2026-10-11**. Highlights of the October 2026 refresh: EU Digital Omnibus (Reg. 2026/1744) high-risk delay to Dec 2027 / Aug 2028; Colorado SB 26-189 replacing the Colorado AI Act; frontier-model laws in CA, NY and IL; South Korea AI Basic Act in force; Vietnam Law on AI in force; India synthetic-content labelling rules; China companion-AI measures; Australia's announced AI standards legislation; US executive order (Sep 29, 2026) renaming AI to "Super Intelligence" in federal documents (terminology only).
+All regulation files carry a `Last Updated` header. Current research date: **2026-12-01** (bimonthly sweep covering Oct 11 to Dec 1, 2026: first EU harmonised standard EN 18286 cited; two new EU Art. 5 prohibitions and the marking deadline on Dec 2, 2026; Australia's frontier-AI obligations and Digital Duty of Care; Japan's planned penalty-bearing amendment; UK AI Cabinet Committee; Philippines EO 131; Vietnam Decree 142/2026; New Zealand, Brazil and US election outcomes). Previous research date 2026-10-11. Highlights of the October 2026 refresh: EU Digital Omnibus (Reg. 2026/1744) high-risk delay to Dec 2027 / Aug 2028; Colorado SB 26-189 replacing the Colorado AI Act; frontier-model laws in CA, NY and IL; South Korea AI Basic Act in force; Vietnam Law on AI in force; India synthetic-content labelling rules; China companion-AI measures; Australia's announced AI standards legislation; US executive order (Sep 29, 2026) renaming AI to "Super Intelligence" in federal documents (terminology only).
 
 ## License
 
